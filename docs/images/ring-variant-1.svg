@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="160" height="84" viewBox="0 0 160 84" style="color-scheme: light dark; color: light-dark(#5f438c,#c5afe8)"><svg version="1.1" viewBox="0 0 24 24" width="70" height="70" aria-hidden="true" focusable="false" style="color: #427fa1" x="45" y="7"><style type="text/css">@media (prefers-reduced-motion: no-preference) {
+    .atelier-loader-ring-arc {
+        transform-origin: 12px 12px;
+        animation: atelier-loader-ring-spin 0.85s linear infinite;
+    }
+}
+
+@keyframes atelier-loader-ring-spin {
+    to { transform: rotate(360deg); }
+}</style><circle cx="12" cy="12" r="10.75" fill="none" stroke="currentColor" stroke-width="2.5" stroke-opacity="0.18"/><circle cx="12" cy="12" r="10.75" fill="none" stroke="currentColor" stroke-width="2.5" class="atelier-loader-ring-arc" pathLength="1" stroke-dasharray="0.72 0.28" stroke-linecap="round"/></svg></svg>

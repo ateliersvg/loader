@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="160" height="84" viewBox="0 0 160 84" style="color-scheme: light dark; color: light-dark(#5f438c,#c5afe8)"><svg version="1.1" viewBox="0 0 24 24" width="72" height="72" focusable="false" aria-hidden="true" x="44" y="6"><path d="M12,2.5L21.5,12L12,21.5L2.5,12Z" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="butt" opacity="0.18"/><path d="M12,2.5L21.5,12L12,21.5L2.5,12Z" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" pathLength="1" stroke-dasharray="0.28 0.72" class="atelier-loader-a-d68730502442eb4d8b90"/><style type="text/css">@keyframes atelier-loader-k-3e00ea64df315f44c6f7{from{stroke-dashoffset:0}to{stroke-dashoffset:-1}}
+@media (prefers-reduced-motion: no-preference) {
+.atelier-loader-a-d68730502442eb4d8b90{animation:atelier-loader-k-3e00ea64df315f44c6f7 1.4s linear 0s infinite}
+}</style></svg></svg>

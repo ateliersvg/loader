@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 24 24" width="72" height="72" aria-hidden="true" focusable="false" style="color: light-dark(#5f438c,#c5afe8); color-scheme: light dark"><circle cx="3.36" cy="12" r="1.86" fill="var(--loader-palette-0,var(--loader-accent,var(--loader-color,currentColor)))" class="atelier-loader-a-2641f3709e7c8cb09844"/><circle cx="9.12" cy="12" r="1.86" fill="var(--loader-palette-1,var(--loader-color,currentColor))" class="atelier-loader-a-e6838652de5253d6e2c8"/><circle cx="14.88" cy="12" r="1.86" fill="var(--loader-palette-2,var(--loader-color,currentColor))" class="atelier-loader-a-799e699c6c06d9ba2c88"/><circle cx="20.64" cy="12" r="1.86" fill="var(--loader-palette-3,var(--loader-color,currentColor))" class="atelier-loader-a-57054a42c2fbaa0ac883"/><style type="text/css">@keyframes atelier-loader-k-87d9aea68d86e706a8b0{0%,68%,100%{opacity:0.2}28%{opacity:0.865}}
+@media (prefers-reduced-motion: no-preference) {
+.atelier-loader-a-2641f3709e7c8cb09844{animation:atelier-loader-k-87d9aea68d86e706a8b0 1.25s cubic-bezier(0.468,0,0.532,1) -1.25s infinite}
+.atelier-loader-a-e6838652de5253d6e2c8{animation:atelier-loader-k-87d9aea68d86e706a8b0 1.25s cubic-bezier(0.468,0,0.532,1) -1.064s infinite}
+.atelier-loader-a-799e699c6c06d9ba2c88{animation:atelier-loader-k-87d9aea68d86e706a8b0 1.25s cubic-bezier(0.468,0,0.532,1) -0.878s infinite}
+.atelier-loader-a-57054a42c2fbaa0ac883{animation:atelier-loader-k-87d9aea68d86e706a8b0 1.25s cubic-bezier(0.468,0,0.532,1) -0.692s infinite}
+}</style></svg>
