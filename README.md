@@ -140,8 +140,16 @@ Choose a loader for the PHP example and animated variants.
 
 ## Contributing
 
-Run `composer qa` to check coding style, static analysis, and tests. Run
-`composer coverage` with PCOV or Xdebug to report coverage.
+[Report a bug or suggest a feature](https://github.com/ateliersvg/loader/issues/new)
+or [open a pull request](https://github.com/ateliersvg/loader/pulls).
+
+Run the checks before submitting a change.
+
+```bash
+composer qa
+```
+
+Please add tests for your changes and update the documentation where needed.
 
 ## License
 
