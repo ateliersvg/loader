@@ -1,8 +1,13 @@
 # Changelog
 
-## 0.7.0 - Unreleased
+Public API and behaviour changes only. Versions follow Semantic Versioning.
 
-- Render 36 animated SVG loaders across six families in PHP.
-- Customize color, size, opacity, spacing, stroke weight and motion with a fluent API.
-- Show measured progress with an accessible label or loop while the total is unknown.
-- Export inline SVG or an Atelier SVG document. Cube wireframe and audio equalizer also support SMIL and static output.
+## 0.7.0 - 2026-12-29
+
+### Added
+
+- `Loader` factories for spinners, dots, loops, signals, progress and mechanical loaders
+- `Animation` methods for size, color, opacity, stroke width, spacing and timing
+- `ProgressAnimation::value()`, a percentage with a label and optional starting value
+- `Animation::svg()` for inline markup and `document()` for an editable SVG
+- `AnimationMode` for CSS, SMIL and static output on Cube Wireframe and Audio Equalizer
