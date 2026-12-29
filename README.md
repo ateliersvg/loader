@@ -2,7 +2,16 @@
 
 <p align="center">Create animated SVG loaders in PHP.</p>
 
-Choose from 36 designs. Four can also display a percentage when you know how much work is left.
+<p align="center">
+  <img alt="PHP Version" src="https://img.shields.io/badge/PHP-8.3%2B-9676d3?labelColor=14141c">
+  <img alt="Tests" src="https://img.shields.io/github/actions/workflow/status/ateliersvg/loader/CI.yml?branch=main&label=Tests&labelColor=14141c&color=9676d3">
+  <img alt="PHPUnit" src="https://img.shields.io/badge/PHPUnit-12%20%7C%2013-9676d3?labelColor=14141c">
+  <img alt="PHPStan" src="https://img.shields.io/badge/PHPStan-max-9676d3?labelColor=14141c">
+  <img alt="License" src="https://img.shields.io/badge/License-MIT-9676d3?labelColor=14141c">
+</p>
+
+Choose from [36 animations](#loaders), including spinning rings, equalizers and progress bars.<br>
+Inline loaders inherit your text color and respect reduced motion preferences.
 
 ```php
 use Atelier\Svg\Loader\Loader;
@@ -12,15 +21,13 @@ echo Loader::ring()
     ->svg();
 ```
 
-## Getting started
+## Installation
 
-Requires PHP 8.3 or later.
-
-```
+```bash
 composer require atelier/loader
 ```
 
-[Embed your first loader](docs/getting-started.md) or [browse all 36 designs](#loaders).
+Requires PHP 8.3 or later. Composer installs `atelier/svg`.
 
 ## Motion
 
@@ -39,6 +46,8 @@ Use `svg()` for inline markup or `document()` to edit the result with Atelier SV
 
 ## Measured progress
 
+Four loaders can show a percentage. For example, animate an upload from 25% to 65%.
+
 ```php
 use Atelier\Svg\Loader\Loader;
 
@@ -47,12 +56,12 @@ echo Loader::progressBar()
     ->svg();
 ```
 
-The [progress bar](docs/loaders/progress-bar.md#measured-progress) moves from 25% to 65% and exposes the percentage to screen readers.
+The [progress bar](docs/loaders/progress-bar.md#measured-progress) exposes its value to screen readers.
 Omit `value()` to loop.
 
 ## Loaders
 
-Choose a loader for the PHP example and animated variants.
+Select a design to see its PHP example and animated variants.
 
 ### Spinners
 
@@ -137,6 +146,16 @@ Choose a loader for the PHP example and animated variants.
     <td align="center" width="25%"><a href="docs/loaders/nested-squares.md"><img src="docs/images/nested-squares.svg" width="150" alt="Three squares rotate from a shared center at staggered phases."><br>Nested squares</a></td>
   </tr>
 </table>
+
+## Documentation
+
+- [Embed your first loader](docs/getting-started.md)
+- [Browse the animated examples](docs/loaders/index.md)
+- [Adjust colors, spacing and motion](docs/customization.md)
+- [Show measured progress](docs/loaders/progress-bar.md#measured-progress)
+- [Choose an output mode](docs/loaders/output-modes.md)
+
+[Atelier SVG website](https://ateliersvg.com/)
 
 ## Contributing
 
